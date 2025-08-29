@@ -1,0 +1,438 @@
+============= Set A =====================
+
+Que 1 : Point 5
+
+1) Write a Java program to convert Array to List.
+
+A class called ArrayToList is given to you.
+
+1. Add a static method: convertToList(String[] inputArray) : This method takes an array of strings as an argument. It should convert the given array to a list of Strings and return this list. 
+
+
+Note that the length of the list must be the same as that of the array. 
+
+2. Return null for errors a null array or an empty list for an empty array.
+
+A Class called Tester with the main method is given to you. Use this class to test your solution
+_______________________________________
+
+Que 2 : Point 5
+
+ Write a java program to find duplicates in an arrayList.
+
+A Duplicates class is given to you. Add the following implementations in the class:
+
+1. A List attribute called numberList. This must be a list of Integers
+
+2. Getter/Setter for the list
+
+3. Implement the default constructor.
+
+  Implement the parameter constructor.
+
+  Implement the method getDuplicatesList():
+
+4. This method must scan through the numberList field of the class. All the numbers in the list that are duplicated (occurs more than once) must be returned as a new List. 
+
+For example, if the numberList is initialized to { 33,45,67,89,33,47,21,45}, the method should return a new list that contains { 33,45}.
+
+ Note that a number may be repeated any number of times in the list, but it should be present in the returned list only once. 
+
+For example, if the numberList is initialized to { 66,66,77,66,66}, the method should return a new list that contains { 66}.
+
+5. If the numberList is empty, or null, return null.
+
+_______________________________________
+
+Que 3 : Point 15
+
+AirlineCustomer Class:
+
+
+
+Create a class named AirlineCustomer with the following private attributes:
+
+customerId (int)
+
+fullName (String)
+
+email (String)
+
+phoneNumber (String)
+
+Implement a default constructor and a parameterized constructor that initializes all attributes.
+
+Implement getter and setter methods for all attributes.
+
+AirlineBookingService Class:
+
+
+Create a class named AirlineBookingService to handle flight bookings.
+
+Maintain an ArrayList of AirlineCustomer objects to store booking details.
+
+Implement a method bookFlight that takes an AirlineCustomer object and adds it to the list of customers.
+
+Implement a method isFirstTimeCustomer that takes an AirlineCustomer object and returns true if the customer is booking for the first time based on their phone number, false otherwise.
+
+Implement a method calculateBookingCost that takes an AirlineCustomer object and a base cost per ticket as parameters. If the customer is booking for the first time, return a booking cost of 0; otherwise, return the base cost per ticket.
+
+Implement a method printBookingDetails that takes an AirlineCustomer object and a booking cost as parameters and returns a message confirming the booking with the customer's full name and the booking cost.
+
+AirlineBookingServiceTester Class:
+
+Create a class named AirlineBookingServiceTester with a main method.
+
+Inside the main method:
+
+Create an instance of AirlineBookingService.
+
+Create two instances of AirlineCustomer.
+
+Book flights for both customers using the bookFlight method.
+
+Test the isFirstTimeCustomer method for both customers and print the results.
+
+Test the calculateBookingCost method for both customers with a base cost per ticket of 1500.0 and print the booking costs.
+
+Test the printBookingDetails method for both customers and print the booking details.
+
+Your implementation should demonstrate the functionality of the airline booking system. Make sure to include appropriate messages and output formats for better clarity.
+
+
+____________________________________________
+
+
+Que 4 : Point 15
+
+
+You are given a list of names stored in an ArrayList<String>. Each name may appear more than once in the list. Write a Java program to find and print all the unique names from the given list.
+
+
+
+Instructions:
+
+-----------------------------
+
+> Write a Java program that takes a list of names as input and outputs all the unique names in the list.
+
+> The program should utilize only ArrayList to store the names and perform the operation.
+
+> Ensure that the program correctly identifies and prints unique names, eliminating any duplicates.
+
+> You may assume that the input list is not empty.
+
+> Consider the efficiency of your solution in terms of time complexity.
+
+
+
+Input as:-
+
+_______________
+
+["John", "Alice", "John", "Bob", "Alice", "Charlie"]
+
+
+
+Ouput as:-
+
+_______________
+
+Unique names:
+
+John
+
+Alice
+
+Bob
+
+Charlie
+
+
+
+=======================================Set B =======================================================================
+
+Que 1 : Point 5
+
+1)
+
+Write a Java program to remove the third element from an array list?
+
+Sample Input/Output
+
+[Red, Green, Orange, White, Black]  
+               
+After removing third element from the list:  
+       
+[Red, Green, White, Black] 
+
+_________________________________________
+
+
+Que 2 : Point 5
+
+2)Write a Java program to search for an element in an array list?
+
+list : [ 23 , 45 , 67, 89 , 22 , 34 , 56 ]
+
+input is: 5
+
+output is: 22
+
+____________________________
+
+Que 3 : Point 15
+
+3)FoodOrderService
+
+FoodCustomer Class:
+
+
+
+Create a class named FoodCustomer with the following private attributes:
+
+customerId (int)
+
+customerName (String)
+
+address (String)
+
+phoneNumber (String)
+
+Implement a default constructor and a parameterized constructor that initializes all attributes.
+
+Implement getter and setter methods for all attributes.
+
+FoodOrderService Class:
+
+
+
+Create a class named FoodOrderService to handle food orders.
+
+Maintain an ArrayList of FoodCustomer objects to store order details.
+
+Implement a method placeOrder that takes a FoodCustomer object and adds it to the list of customers.
+
+Implement a method isFirstTimeCustomer that takes a FoodCustomer object and returns true if the customer is ordering for the first time based on their phone number, false otherwise.
+
+Implement a method calculateBill that takes a FoodCustomer object and a base delivery charge as parameters. If the customer is ordering for the first time, return a bill of 0; otherwise, return the base delivery charge.
+
+Implement a method printBill that takes a FoodCustomer object and a bill amount as parameters and returns a message confirming the order with the customer's name and the bill amount.
+
+FoodOrderServiceTester Class:
+
+
+
+Create a class named FoodOrderServiceTester with a main method.
+
+Inside the main method:
+
+Create an instance of FoodOrderService.
+
+Create two instances of FoodCustomer.
+
+Place orders for both customers using the placeOrder method.
+
+Test the isFirstTimeCustomer method for both customers and print the results.
+
+Test the calculateBill method for both customers with a base delivery charge of 50.0 and print the bills.
+
+Test the printBill method for both customers and print the bills.
+
+Your implementation should demonstrate the functionality of the food ordering system. Make sure to include appropriate messages and output formats for better clarity.
+
+
+
+
+
+
+
+Ouput :-
+
+Yes , Yes , Yes , No , Yes 
+
+---------------------------------
+
+Que 4 : Point 15
+
+4)
+You are given a list of students along with their grades in a subject. Write a Java program to find and print the names of students who scored the highest grade.
+
+Instructions:
+________________
+
+> Implement a Java program that takes a list of students and their grades as input and outputs the names 
+
+ of students who achieved the highest grade.
+
+> The program should utilize only ArrayList to store student data and perform the necessary operations.
+
+> Ensure that the program correctly identifies and prints the names of all students who scored the highest grade.
+
+> You may assume that the input list of students is not empty.
+
+> Consider the efficiency of your solution in terms of time complexity.
+
+Input as:
+______________
+
+Student("John", 85)
+
+Student("Alice", 92)
+
+Student("Bob", 88)
+
+Student("Charlie", 85)
+
+Student("Emily", 90)
+
+Ouput as:
+______________
+
+Students with the highest grade:
+Alice
+
+==========================================Set C=====================================
+
+Que 1 : Point 5
+
+
+Write a Java program to copy one array list into another?
+
+Sample Input /Output
+
+List1: [1, 2, 3, 4]                           
+
+List2: [A, B, C, D] 
+                        
+Copy List to List2,
+                          
+After copy:                               
+
+List1: [A, B, C, D]                           
+
+List2: [A, B, C, D]
+
+------------------------------
+
+Que 2 : Point 5
+
+Write a Java program to replace the second element of an ArrayList with the specified element?
+
+Input as :-
+
+[Hello , Hi ]
+
+replaceElement= " bye "
+
+Ouput as :-
+
+[Hello,bye]
+
+--------------------------------
+
+
+Que 3 : Point 15
+
+3) GasBookingServices
+
+GasCustomer Class:
+
+
+
+Create a class named GasCustomer with the following private attributes:
+
+customerId (int)
+
+customerName (String)
+
+address (String)
+
+phoneNumber (String)
+
+Implement a default constructor and a parameterized constructor that initializes all attributes.
+
+Implement getter and setter methods for all attributes.
+
+GasBookingService Class:
+
+
+
+Create a class named GasBookingService to handle gas bookings.
+
+Maintain an ArrayList of GasCustomer objects to store booking details.
+
+Implement a method bookGas that takes a GasCustomer object and adds it to the list of customers.
+
+Implement a method isFirstTimeCustomer that takes a GasCustomer object and returns true if the customer is booking gas for the first time based on their phone number, false otherwise.
+
+Implement a method calculateBill that takes a GasCustomer object and a base booking charge as parameters. If the customer is booking gas for the first time, return a bill of 800; otherwise, return the base booking charge 200.
+
+Implement a method printBill that takes a GasCustomer object and a bill amount as parameters and returns a message confirming the gas booking with the customer's name and the bill amount.
+
+GasBookingServiceTester Class:
+
+
+
+Create a class named GasBookingServiceTester with a main method.
+
+Inside the main method:
+
+Create an instance of GasBookingService.
+
+Create two instances of GasCustomer.
+
+Book gas for both customers using the bookGas method.
+
+Test the isFirstTimeCustomer method for both customers and print the results.
+
+Test the calculateBill method for both customers with a base booking charge of 200.0 and print the bills.
+
+Test the printBill method for both customers and print the bills.
+
+
+
+
+------------------------
+
+Que 4 : Point 15
+
+You have recorded the temperature of a city for each day of a month and stored it in an ArrayList<Double>. Write a Java program to calculate and print the average temperature for the month.
+
+
+
+Instructions:
+
+________________
+
+> Implement a Java program that takes a list of temperatures for each day of the month as input and calculates
+
+ the average temperature for the entire month.
+
+> Ensure that the program correctly calculates the average temperature by summing up all the temperatures
+
+ and dividing by the total number of days in the month.
+
+> You may assume that the input list of temperatures is not empty and contains valid temperature values.
+
+ Utilize only ArrayList to store the temperatures and perform the necessary operations.
+
+> Consider the efficiency of your solution in terms of time complexity.
+
+
+
+
+
+Given the list of temperatures for each day of the month as input:
+
+[25.5, 26.0, 27.5, ..., 15.5, 15.0, 14.5, 14.0]
+
+
+
+The program should output:
+
+Average temperature for the month: 21.5 degrees Celsius
+
+`
+
+

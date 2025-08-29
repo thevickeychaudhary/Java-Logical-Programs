@@ -1,0 +1,33 @@
+	Student Management System link                                                                                                      Aug 2023 – Feb 2024 
+• Developed a full-stack web application using Java, JSP, Servlets, JDBC, and Oracle.
+• Created a relational database to manage admin login, student login, students records, courses, and performance
+• Implemented secure CRUD operations for student registration, results, and user roles.
+• Designed a responsive UI using Bootstrap for smooth access across devices.
+
+• QuickBites is a full-stack Java application for online food ordering and delivery. It connects customers,
+restaurants and delivery agents with a user-friendly interface
+• Menu Management: Browse/filter restaurants, update menus.
+• Order Tracking: Real-time orders with smart delivery assignment.
+• Secure Payments: Online & cash-on-delivery options
+• Admin Dashboard: Manage users, orders & app analytics
+
+CERTIFICATES 
+	
+•	Core Java Course Completion Certificate by Zeetron Networks.
+•	Java Developer Training Completion Certificate by Naresh i Technologies.
+
+
+	Tools : Maven, Agile, Jira, GitHub, Postman, Swagger, Jenkins, Docker, Kubernetes, JMeter, JUnit, Mockito, JaCoCo, SonarQube, Log4j, Splunk.
+
+
+	QuickBites(Food Delivery Application) link                                                                               July 2024 – April 2025  
+•	Tech Stack: Java, JDBC, MySQL, JSP/Servlets, HTML/CSS, JavaScript
+•	A full-stack Java-based web application designed for seamless online food ordering and delivery. QuickBites provides an intuitive interface for customers, restaurant owners, and delivery agents.
+•	Restaurant & Menu Management: Search, filter, and manage restaurant listings and dynamic menu updates.
+•	Real-Time Order Tracking: Live order status updates with automated delivery agent assignment.
+•	Secure Payment Integration: Supports both online payments and cash-on-delivery (COD) options.
+•	Admin Dashboard: Centralized panel for managing users, orders, restaurants, and viewing app analytics.
+•	Role-Based Access: Different access levels for Admin, Restaurant Owner, Delivery Agent, and Customer.
+
+
+Java Developer with 1 year of hands-on experience and strong foundational knowledge in Core Java, JDBC, Servlets, JSP, and basic Spring Framework. Familiar with front-end technologies like HTML, CSS, Bootstrap, and skilled in using MySQL/Oracle databases. Eager to apply academic knowledge and project experience to real-world applications. Committed to learning, growing, and contributing to impactful software development projects.

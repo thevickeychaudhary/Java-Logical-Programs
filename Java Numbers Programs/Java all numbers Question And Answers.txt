@@ -1,0 +1,74 @@
+
+1. Basic Number Operations
+
+Addition, subtraction, multiplication, division.
+Finding maximum/minimum of two or more numbers.
+Swapping two numbers (with/without a temporary variable).
+
+2. Number Properties
+
+ Prime number check.
+ Armstrong number check.
+Perfect number check.
+Palindrome number check.
+Automorphic number check.
+Strong number check.
+Harshad (or Niven) number check.
+
+3. Number Sequences
+
+Generating Fibonacci sequence.
+Generating factorial of a number.
+Sum of the first 
+𝑛
+n natural numbers.
+Sum of squares/cubes of digits.
+
+4. Mathematical Computations
+
+Greatest Common Divisor (GCD) or Least Common Multiple (LCM).
+Square root or nth root calculation.
+Logarithmic and exponential computations.
+
+5. Number Conversions
+Binary to decimal, decimal to binary.
+Decimal to octal, octal to decimal.
+Decimal to hexadecimal, hexadecimal to decimal.
+
+6. Number Patterns
+Printing patterns with numbers (e.g., triangles, pyramids).
+Pascal’s triangle.
+Magic square.
+
+7. Advanced Algorithms
+Prime factorization.
+Finding all divisors of a number.
+Sieve of Eratosthenes for prime numbers.
+Reverse a number without using String.
+Finding nth digit of a number.
+
+8. Miscellaneous
+Random number generation.
+Digit sum and product of a number.
+Count the digits in a number.
+Check if a number is odd or even.
+Check if a number is positive, negative, or zero.
+Converting a number to words (e.g., 123 -> "One Hundred Twenty-Three").
+
+9. Game and Application Programs
+Number guessing game.
+Finding missing numbers in a sequence.
+Calculating large Fibonacci numbers using BigInteger.
+
+10. Data Structure-Related
+Finding a majority element (appears more than n/2 times).
+Working with numerical arrays:
+Sorting.
+Searching.
+Subarray sums and products.
+
+Real-world Application Programs
+Finance: Compound interest calculation.
+Statistics: Mean, median, mode calculations.
+Cryptography: RSA key generation with prime numbers.
+Physics/Mathematics: Numerical integrations, solving quadratic equations
